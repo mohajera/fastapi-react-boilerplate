@@ -1,0 +1,54 @@
+.panel {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+  text-align: left;
+}
+
+.panel h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+.muted {
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.muted code {
+  font-size: 0.9em;
+}
+
+.status {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.status-loading {
+  background: var(--chip-bg);
+  color: var(--text);
+}
+
+.status-ok {
+  background: var(--ok-bg);
+  color: var(--ok-fg);
+}
+
+.status-error {
+  background: var(--err-bg);
+  color: var(--err-fg);
+}
+
+.raw {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  background: var(--code-bg);
+  color: var(--text);
+  font-size: 0.85rem;
+  overflow-x: auto;
+}
